@@ -23,7 +23,7 @@ fim desta página).*
 |---|---|
 | ![Tela de título](imagens/fotos/01.jpg) | ![Começo da história](imagens/fotos/02.jpg) |
 | Tela de título | Começo da história |
-| ![Menu](imagens/fotos/03.jpg) | ![Comandos da luta](imagens/fotos/04.jpg) |
+| ![Menu](imagens/fotos/05.jpg) | ![Comandos da luta](imagens/fotos/04.jpg) |
 | Menu | Comandos da luta |
 
 ## 📥 Download
