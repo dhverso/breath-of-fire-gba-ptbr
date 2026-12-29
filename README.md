@@ -25,6 +25,8 @@ fim desta página).*
 | Tela de título | Começo da história |
 | ![Menu](imagens/fotos/05.jpg) | ![Comandos da luta](imagens/fotos/04.jpg) |
 | Menu | Comandos da luta |
+| ![Vila em chamas](imagens/fotos/11.jpg) | ![Loja de itens](imagens/fotos/12.jpg) |
+| Vila em chamas | Loja de itens |
 
 ## 📥 Download
 
